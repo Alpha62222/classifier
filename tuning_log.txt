@@ -1,0 +1,1180 @@
+2025-08-23 02:33:05,868 - INFO - Loading and preparing data...
+2025-08-23 02:33:05,894 - INFO - Total samples: 1077
+2025-08-23 02:33:05,894 - INFO - foundation: 256 (23.8%)
+2025-08-23 02:33:05,895 - INFO - compliance: 97 (9.0%)
+2025-08-23 02:33:05,895 - INFO - applied: 338 (31.4%)
+2025-08-23 02:33:05,900 - INFO - Train: 753, Val: 162, Test: 162
+2025-08-23 02:33:05,900 - INFO - Balanced weight for foundation: 2.10
+2025-08-23 02:33:05,901 - INFO - Balanced weight for compliance: 5.55
+2025-08-23 02:33:05,901 - INFO - Balanced weight for applied: 1.59
+2025-08-23 02:33:05,975 - INFO - Using device: cuda
+2025-08-23 02:33:05,975 - INFO - Generating Phase 1 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 2 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 3 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 4 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 5 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 6 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 7 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 8 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 9 configurations...
+2025-08-23 02:33:05,975 - INFO - Generating Phase 10 configurations (combined best)...
+2025-08-23 02:33:05,976 - INFO - Generated 168 experiment configurations
+2025-08-23 02:33:05,976 - INFO - Starting tuning with 168 configurations
+2025-08-23 02:33:05,976 - INFO - 
+======================================================================
+2025-08-23 02:33:05,976 - INFO - Starting 168 experiments
+2025-08-23 02:33:05,976 - INFO - ======================================================================
+2025-08-23 02:33:05,977 - INFO - 
+Progress: 1/168
+2025-08-23 02:33:05,977 - INFO - 
+======================================================================
+2025-08-23 02:33:05,977 - INFO - Starting Experiment: phase1_0000
+2025-08-23 02:33:05,977 - INFO - ======================================================================
+2025-08-23 02:33:05,977 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:05,977 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:05,977 - INFO - Epochs: 10
+2025-08-23 02:33:05,977 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:07,409 - ERROR - Experiment phase1_0000 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:07,409 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:07,416 - INFO - 
+Progress: 2/168
+2025-08-23 02:33:07,416 - INFO - 
+======================================================================
+2025-08-23 02:33:07,416 - INFO - Starting Experiment: phase1_0001
+2025-08-23 02:33:07,416 - INFO - ======================================================================
+2025-08-23 02:33:07,416 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:07,416 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:07,416 - INFO - Epochs: 15
+2025-08-23 02:33:07,416 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:08,012 - ERROR - Experiment phase1_0001 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:08,012 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:08,020 - INFO - 
+Progress: 3/168
+2025-08-23 02:33:08,020 - INFO - 
+======================================================================
+2025-08-23 02:33:08,020 - INFO - Starting Experiment: phase1_0002
+2025-08-23 02:33:08,020 - INFO - ======================================================================
+2025-08-23 02:33:08,020 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:08,020 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:08,020 - INFO - Epochs: 20
+2025-08-23 02:33:08,020 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:08,559 - ERROR - Experiment phase1_0002 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:08,560 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:08,567 - INFO - 
+Progress: 4/168
+2025-08-23 02:33:08,567 - INFO - 
+======================================================================
+2025-08-23 02:33:08,567 - INFO - Starting Experiment: phase1_0003
+2025-08-23 02:33:08,567 - INFO - ======================================================================
+2025-08-23 02:33:08,568 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:08,568 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:08,568 - INFO - Epochs: 10
+2025-08-23 02:33:08,568 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:09,129 - ERROR - Experiment phase1_0003 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:09,130 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:09,139 - INFO - 
+Progress: 5/168
+2025-08-23 02:33:09,139 - INFO - 
+======================================================================
+2025-08-23 02:33:09,139 - INFO - Starting Experiment: phase1_0004
+2025-08-23 02:33:09,139 - INFO - ======================================================================
+2025-08-23 02:33:09,139 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:09,139 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:09,139 - INFO - Epochs: 15
+2025-08-23 02:33:09,139 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:09,723 - ERROR - Experiment phase1_0004 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:09,723 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:09,731 - INFO - 
+Progress: 6/168
+2025-08-23 02:33:09,731 - INFO - 
+======================================================================
+2025-08-23 02:33:09,731 - INFO - Starting Experiment: phase1_0005
+2025-08-23 02:33:09,731 - INFO - ======================================================================
+2025-08-23 02:33:09,731 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:09,731 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:09,731 - INFO - Epochs: 20
+2025-08-23 02:33:09,731 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:10,287 - ERROR - Experiment phase1_0005 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:10,287 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:10,296 - INFO - 
+Progress: 7/168
+2025-08-23 02:33:10,296 - INFO - 
+======================================================================
+2025-08-23 02:33:10,296 - INFO - Starting Experiment: phase1_0006
+2025-08-23 02:33:10,297 - INFO - ======================================================================
+2025-08-23 02:33:10,297 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:10,297 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:10,297 - INFO - Epochs: 10
+2025-08-23 02:33:10,297 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:10,879 - ERROR - Experiment phase1_0006 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:10,879 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:10,888 - INFO - 
+Progress: 8/168
+2025-08-23 02:33:10,888 - INFO - 
+======================================================================
+2025-08-23 02:33:10,888 - INFO - Starting Experiment: phase1_0007
+2025-08-23 02:33:10,889 - INFO - ======================================================================
+2025-08-23 02:33:10,889 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:10,889 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:10,889 - INFO - Epochs: 15
+2025-08-23 02:33:10,889 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:11,461 - ERROR - Experiment phase1_0007 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:11,461 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:11,470 - INFO - 
+Progress: 9/168
+2025-08-23 02:33:11,470 - INFO - 
+======================================================================
+2025-08-23 02:33:11,470 - INFO - Starting Experiment: phase1_0008
+2025-08-23 02:33:11,471 - INFO - ======================================================================
+2025-08-23 02:33:11,471 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:11,471 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:11,471 - INFO - Epochs: 20
+2025-08-23 02:33:11,471 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:12,059 - ERROR - Experiment phase1_0008 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:12,059 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:12,066 - INFO - 
+Progress: 10/168
+2025-08-23 02:33:12,066 - INFO - 
+======================================================================
+2025-08-23 02:33:12,066 - INFO - Starting Experiment: phase1_0009
+2025-08-23 02:33:12,066 - INFO - ======================================================================
+2025-08-23 02:33:12,066 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:12,066 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:12,066 - INFO - Epochs: 10
+2025-08-23 02:33:12,066 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:12,632 - ERROR - Experiment phase1_0009 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:12,632 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:12,640 - INFO - 
+Progress: 11/168
+2025-08-23 02:33:12,640 - INFO - 
+======================================================================
+2025-08-23 02:33:12,640 - INFO - Starting Experiment: phase1_0010
+2025-08-23 02:33:12,640 - INFO - ======================================================================
+2025-08-23 02:33:12,640 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:12,641 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:12,641 - INFO - Epochs: 15
+2025-08-23 02:33:12,641 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:13,355 - ERROR - Experiment phase1_0010 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:13,355 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:13,361 - INFO - 
+Progress: 12/168
+2025-08-23 02:33:13,362 - INFO - 
+======================================================================
+2025-08-23 02:33:13,362 - INFO - Starting Experiment: phase1_0011
+2025-08-23 02:33:13,362 - INFO - ======================================================================
+2025-08-23 02:33:13,362 - INFO - Learning rate: 1e-05
+2025-08-23 02:33:13,362 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:13,362 - INFO - Epochs: 20
+2025-08-23 02:33:13,362 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:13,940 - ERROR - Experiment phase1_0011 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:13,940 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:13,948 - INFO - 
+Progress: 13/168
+2025-08-23 02:33:13,948 - INFO - 
+======================================================================
+2025-08-23 02:33:13,948 - INFO - Starting Experiment: phase1_0012
+2025-08-23 02:33:13,948 - INFO - ======================================================================
+2025-08-23 02:33:13,948 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:13,948 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:13,948 - INFO - Epochs: 10
+2025-08-23 02:33:13,948 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:14,719 - ERROR - Experiment phase1_0012 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:14,719 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:14,727 - INFO - 
+Progress: 14/168
+2025-08-23 02:33:14,727 - INFO - 
+======================================================================
+2025-08-23 02:33:14,727 - INFO - Starting Experiment: phase1_0013
+2025-08-23 02:33:14,727 - INFO - ======================================================================
+2025-08-23 02:33:14,727 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:14,727 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:14,727 - INFO - Epochs: 15
+2025-08-23 02:33:14,727 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:15,490 - ERROR - Experiment phase1_0013 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:15,491 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:15,498 - INFO - 
+Progress: 15/168
+2025-08-23 02:33:15,498 - INFO - 
+======================================================================
+2025-08-23 02:33:15,498 - INFO - Starting Experiment: phase1_0014
+2025-08-23 02:33:15,498 - INFO - ======================================================================
+2025-08-23 02:33:15,498 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:15,499 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:15,499 - INFO - Epochs: 20
+2025-08-23 02:33:15,499 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:16,069 - ERROR - Experiment phase1_0014 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:16,069 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:16,076 - INFO - 
+Progress: 16/168
+2025-08-23 02:33:16,076 - INFO - 
+======================================================================
+2025-08-23 02:33:16,076 - INFO - Starting Experiment: phase1_0015
+2025-08-23 02:33:16,076 - INFO - ======================================================================
+2025-08-23 02:33:16,076 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:16,076 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:16,076 - INFO - Epochs: 10
+2025-08-23 02:33:16,076 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:16,613 - ERROR - Experiment phase1_0015 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:16,614 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:16,620 - INFO - 
+Progress: 17/168
+2025-08-23 02:33:16,621 - INFO - 
+======================================================================
+2025-08-23 02:33:16,621 - INFO - Starting Experiment: phase1_0016
+2025-08-23 02:33:16,621 - INFO - ======================================================================
+2025-08-23 02:33:16,621 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:16,621 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:16,621 - INFO - Epochs: 15
+2025-08-23 02:33:16,621 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:17,154 - ERROR - Experiment phase1_0016 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:17,154 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:17,162 - INFO - 
+Progress: 18/168
+2025-08-23 02:33:17,162 - INFO - 
+======================================================================
+2025-08-23 02:33:17,162 - INFO - Starting Experiment: phase1_0017
+2025-08-23 02:33:17,162 - INFO - ======================================================================
+2025-08-23 02:33:17,162 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:17,162 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:17,162 - INFO - Epochs: 20
+2025-08-23 02:33:17,162 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:17,865 - ERROR - Experiment phase1_0017 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:17,865 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:17,872 - INFO - 
+Progress: 19/168
+2025-08-23 02:33:17,872 - INFO - 
+======================================================================
+2025-08-23 02:33:17,872 - INFO - Starting Experiment: phase1_0018
+2025-08-23 02:33:17,872 - INFO - ======================================================================
+2025-08-23 02:33:17,873 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:17,873 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:17,873 - INFO - Epochs: 10
+2025-08-23 02:33:17,873 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:18,560 - ERROR - Experiment phase1_0018 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:18,561 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:18,568 - INFO - 
+Progress: 20/168
+2025-08-23 02:33:18,568 - INFO - 
+======================================================================
+2025-08-23 02:33:18,568 - INFO - Starting Experiment: phase1_0019
+2025-08-23 02:33:18,568 - INFO - ======================================================================
+2025-08-23 02:33:18,568 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:18,569 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:18,569 - INFO - Epochs: 15
+2025-08-23 02:33:18,569 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:19,111 - ERROR - Experiment phase1_0019 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:19,112 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:19,120 - INFO - 
+Progress: 21/168
+2025-08-23 02:33:19,121 - INFO - 
+======================================================================
+2025-08-23 02:33:19,121 - INFO - Starting Experiment: phase1_0020
+2025-08-23 02:33:19,121 - INFO - ======================================================================
+2025-08-23 02:33:19,121 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:19,121 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:19,121 - INFO - Epochs: 20
+2025-08-23 02:33:19,121 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:19,668 - ERROR - Experiment phase1_0020 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:19,668 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:19,675 - INFO - 
+Progress: 22/168
+2025-08-23 02:33:19,675 - INFO - 
+======================================================================
+2025-08-23 02:33:19,675 - INFO - Starting Experiment: phase1_0021
+2025-08-23 02:33:19,675 - INFO - ======================================================================
+2025-08-23 02:33:19,675 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:19,675 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:19,675 - INFO - Epochs: 10
+2025-08-23 02:33:19,675 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:20,229 - ERROR - Experiment phase1_0021 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:20,229 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:20,236 - INFO - 
+Progress: 23/168
+2025-08-23 02:33:20,236 - INFO - 
+======================================================================
+2025-08-23 02:33:20,236 - INFO - Starting Experiment: phase1_0022
+2025-08-23 02:33:20,236 - INFO - ======================================================================
+2025-08-23 02:33:20,236 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:20,236 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:20,236 - INFO - Epochs: 15
+2025-08-23 02:33:20,236 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:20,952 - ERROR - Experiment phase1_0022 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:20,953 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:20,960 - INFO - 
+Progress: 24/168
+2025-08-23 02:33:20,960 - INFO - 
+======================================================================
+2025-08-23 02:33:20,960 - INFO - Starting Experiment: phase1_0023
+2025-08-23 02:33:20,960 - INFO - ======================================================================
+2025-08-23 02:33:20,960 - INFO - Learning rate: 1.5e-05
+2025-08-23 02:33:20,960 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:20,960 - INFO - Epochs: 20
+2025-08-23 02:33:20,960 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:21,544 - ERROR - Experiment phase1_0023 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:21,544 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:21,556 - INFO - 
+Progress: 25/168
+2025-08-23 02:33:21,556 - INFO - 
+======================================================================
+2025-08-23 02:33:21,556 - INFO - Starting Experiment: phase1_0024
+2025-08-23 02:33:21,557 - INFO - ======================================================================
+2025-08-23 02:33:21,557 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:21,557 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:21,557 - INFO - Epochs: 10
+2025-08-23 02:33:21,557 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:22,190 - ERROR - Experiment phase1_0024 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:22,190 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:22,199 - INFO - 
+Progress: 26/168
+2025-08-23 02:33:22,199 - INFO - 
+======================================================================
+2025-08-23 02:33:22,199 - INFO - Starting Experiment: phase1_0025
+2025-08-23 02:33:22,199 - INFO - ======================================================================
+2025-08-23 02:33:22,199 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:22,199 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:22,199 - INFO - Epochs: 15
+2025-08-23 02:33:22,199 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:22,826 - ERROR - Experiment phase1_0025 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:22,826 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:22,835 - INFO - 
+Progress: 27/168
+2025-08-23 02:33:22,835 - INFO - 
+======================================================================
+2025-08-23 02:33:22,835 - INFO - Starting Experiment: phase1_0026
+2025-08-23 02:33:22,835 - INFO - ======================================================================
+2025-08-23 02:33:22,835 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:22,835 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:22,835 - INFO - Epochs: 20
+2025-08-23 02:33:22,835 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:23,544 - ERROR - Experiment phase1_0026 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:23,544 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:23,551 - INFO - 
+Progress: 28/168
+2025-08-23 02:33:23,551 - INFO - 
+======================================================================
+2025-08-23 02:33:23,551 - INFO - Starting Experiment: phase1_0027
+2025-08-23 02:33:23,551 - INFO - ======================================================================
+2025-08-23 02:33:23,551 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:23,551 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:23,551 - INFO - Epochs: 10
+2025-08-23 02:33:23,551 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:24,123 - ERROR - Experiment phase1_0027 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:24,123 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:24,130 - INFO - 
+Progress: 29/168
+2025-08-23 02:33:24,130 - INFO - 
+======================================================================
+2025-08-23 02:33:24,131 - INFO - Starting Experiment: phase1_0028
+2025-08-23 02:33:24,131 - INFO - ======================================================================
+2025-08-23 02:33:24,131 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:24,131 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:24,131 - INFO - Epochs: 15
+2025-08-23 02:33:24,131 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:24,706 - ERROR - Experiment phase1_0028 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:24,706 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:24,713 - INFO - 
+Progress: 30/168
+2025-08-23 02:33:24,713 - INFO - 
+======================================================================
+2025-08-23 02:33:24,713 - INFO - Starting Experiment: phase1_0029
+2025-08-23 02:33:24,713 - INFO - ======================================================================
+2025-08-23 02:33:24,713 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:24,713 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:24,714 - INFO - Epochs: 20
+2025-08-23 02:33:24,714 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:25,255 - ERROR - Experiment phase1_0029 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:25,256 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:25,262 - INFO - 
+Progress: 31/168
+2025-08-23 02:33:25,262 - INFO - 
+======================================================================
+2025-08-23 02:33:25,262 - INFO - Starting Experiment: phase1_0030
+2025-08-23 02:33:25,262 - INFO - ======================================================================
+2025-08-23 02:33:25,262 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:25,262 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:25,262 - INFO - Epochs: 10
+2025-08-23 02:33:25,262 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:25,961 - ERROR - Experiment phase1_0030 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:25,962 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:25,968 - INFO - 
+Progress: 32/168
+2025-08-23 02:33:25,969 - INFO - 
+======================================================================
+2025-08-23 02:33:25,969 - INFO - Starting Experiment: phase1_0031
+2025-08-23 02:33:25,969 - INFO - ======================================================================
+2025-08-23 02:33:25,969 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:25,969 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:25,969 - INFO - Epochs: 15
+2025-08-23 02:33:25,969 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:26,518 - ERROR - Experiment phase1_0031 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:26,519 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:26,525 - INFO - 
+Progress: 33/168
+2025-08-23 02:33:26,525 - INFO - 
+======================================================================
+2025-08-23 02:33:26,526 - INFO - Starting Experiment: phase1_0032
+2025-08-23 02:33:26,526 - INFO - ======================================================================
+2025-08-23 02:33:26,526 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:26,526 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:26,526 - INFO - Epochs: 20
+2025-08-23 02:33:26,526 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:27,067 - ERROR - Experiment phase1_0032 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:27,067 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:27,074 - INFO - 
+Progress: 34/168
+2025-08-23 02:33:27,074 - INFO - 
+======================================================================
+2025-08-23 02:33:27,074 - INFO - Starting Experiment: phase1_0033
+2025-08-23 02:33:27,075 - INFO - ======================================================================
+2025-08-23 02:33:27,075 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:27,075 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:27,075 - INFO - Epochs: 10
+2025-08-23 02:33:27,075 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:27,634 - ERROR - Experiment phase1_0033 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:27,635 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:27,642 - INFO - 
+Progress: 35/168
+2025-08-23 02:33:27,642 - INFO - 
+======================================================================
+2025-08-23 02:33:27,642 - INFO - Starting Experiment: phase1_0034
+2025-08-23 02:33:27,642 - INFO - ======================================================================
+2025-08-23 02:33:27,642 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:27,642 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:27,642 - INFO - Epochs: 15
+2025-08-23 02:33:27,642 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:28,348 - ERROR - Experiment phase1_0034 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:28,349 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:28,356 - INFO - 
+Progress: 36/168
+2025-08-23 02:33:28,356 - INFO - 
+======================================================================
+2025-08-23 02:33:28,356 - INFO - Starting Experiment: phase1_0035
+2025-08-23 02:33:28,356 - INFO - ======================================================================
+2025-08-23 02:33:28,356 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:28,356 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:28,356 - INFO - Epochs: 20
+2025-08-23 02:33:28,356 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:29,019 - ERROR - Experiment phase1_0035 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:29,020 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:29,027 - INFO - 
+Progress: 37/168
+2025-08-23 02:33:29,027 - INFO - 
+======================================================================
+2025-08-23 02:33:29,027 - INFO - Starting Experiment: phase1_0036
+2025-08-23 02:33:29,027 - INFO - ======================================================================
+2025-08-23 02:33:29,027 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:29,027 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:29,027 - INFO - Epochs: 10
+2025-08-23 02:33:29,027 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:29,592 - ERROR - Experiment phase1_0036 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:29,592 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:29,599 - INFO - 
+Progress: 38/168
+2025-08-23 02:33:29,599 - INFO - 
+======================================================================
+2025-08-23 02:33:29,600 - INFO - Starting Experiment: phase1_0037
+2025-08-23 02:33:29,600 - INFO - ======================================================================
+2025-08-23 02:33:29,600 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:29,600 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:29,600 - INFO - Epochs: 15
+2025-08-23 02:33:29,600 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:30,179 - ERROR - Experiment phase1_0037 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:30,179 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:30,188 - INFO - 
+Progress: 39/168
+2025-08-23 02:33:30,188 - INFO - 
+======================================================================
+2025-08-23 02:33:30,188 - INFO - Starting Experiment: phase1_0038
+2025-08-23 02:33:30,188 - INFO - ======================================================================
+2025-08-23 02:33:30,188 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:30,188 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:30,188 - INFO - Epochs: 20
+2025-08-23 02:33:30,188 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:30,907 - ERROR - Experiment phase1_0038 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:30,907 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:30,915 - INFO - 
+Progress: 40/168
+2025-08-23 02:33:30,915 - INFO - 
+======================================================================
+2025-08-23 02:33:30,915 - INFO - Starting Experiment: phase1_0039
+2025-08-23 02:33:30,915 - INFO - ======================================================================
+2025-08-23 02:33:30,915 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:30,915 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:30,915 - INFO - Epochs: 10
+2025-08-23 02:33:30,915 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:31,470 - ERROR - Experiment phase1_0039 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:31,471 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:31,479 - INFO - 
+Progress: 41/168
+2025-08-23 02:33:31,479 - INFO - 
+======================================================================
+2025-08-23 02:33:31,479 - INFO - Starting Experiment: phase1_0040
+2025-08-23 02:33:31,479 - INFO - ======================================================================
+2025-08-23 02:33:31,479 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:31,479 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:31,479 - INFO - Epochs: 15
+2025-08-23 02:33:31,480 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:32,029 - ERROR - Experiment phase1_0040 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:32,030 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:32,038 - INFO - 
+Progress: 42/168
+2025-08-23 02:33:32,039 - INFO - 
+======================================================================
+2025-08-23 02:33:32,039 - INFO - Starting Experiment: phase1_0041
+2025-08-23 02:33:32,039 - INFO - ======================================================================
+2025-08-23 02:33:32,039 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:32,039 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:32,039 - INFO - Epochs: 20
+2025-08-23 02:33:32,039 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:32,609 - ERROR - Experiment phase1_0041 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:32,609 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:32,616 - INFO - 
+Progress: 43/168
+2025-08-23 02:33:32,616 - INFO - 
+======================================================================
+2025-08-23 02:33:32,616 - INFO - Starting Experiment: phase1_0042
+2025-08-23 02:33:32,616 - INFO - ======================================================================
+2025-08-23 02:33:32,616 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:32,616 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:32,617 - INFO - Epochs: 10
+2025-08-23 02:33:32,617 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:33,326 - ERROR - Experiment phase1_0042 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:33,326 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:33,335 - INFO - 
+Progress: 44/168
+2025-08-23 02:33:33,335 - INFO - 
+======================================================================
+2025-08-23 02:33:33,335 - INFO - Starting Experiment: phase1_0043
+2025-08-23 02:33:33,335 - INFO - ======================================================================
+2025-08-23 02:33:33,335 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:33,336 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:33,336 - INFO - Epochs: 15
+2025-08-23 02:33:33,336 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:33,898 - ERROR - Experiment phase1_0043 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:33,898 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:33,905 - INFO - 
+Progress: 45/168
+2025-08-23 02:33:33,906 - INFO - 
+======================================================================
+2025-08-23 02:33:33,906 - INFO - Starting Experiment: phase1_0044
+2025-08-23 02:33:33,906 - INFO - ======================================================================
+2025-08-23 02:33:33,906 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:33,906 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:33,906 - INFO - Epochs: 20
+2025-08-23 02:33:33,906 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:34,489 - ERROR - Experiment phase1_0044 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:34,489 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:34,497 - INFO - 
+Progress: 46/168
+2025-08-23 02:33:34,497 - INFO - 
+======================================================================
+2025-08-23 02:33:34,497 - INFO - Starting Experiment: phase1_0045
+2025-08-23 02:33:34,497 - INFO - ======================================================================
+2025-08-23 02:33:34,497 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:34,498 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:34,498 - INFO - Epochs: 10
+2025-08-23 02:33:34,498 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:35,075 - ERROR - Experiment phase1_0045 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:35,075 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:35,082 - INFO - 
+Progress: 47/168
+2025-08-23 02:33:35,083 - INFO - 
+======================================================================
+2025-08-23 02:33:35,083 - INFO - Starting Experiment: phase1_0046
+2025-08-23 02:33:35,083 - INFO - ======================================================================
+2025-08-23 02:33:35,083 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:35,083 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:35,083 - INFO - Epochs: 15
+2025-08-23 02:33:35,083 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:35,824 - ERROR - Experiment phase1_0046 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:35,824 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:35,833 - INFO - 
+Progress: 48/168
+2025-08-23 02:33:35,833 - INFO - 
+======================================================================
+2025-08-23 02:33:35,834 - INFO - Starting Experiment: phase1_0047
+2025-08-23 02:33:35,834 - INFO - ======================================================================
+2025-08-23 02:33:35,834 - INFO - Learning rate: 3e-05
+2025-08-23 02:33:35,834 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:35,834 - INFO - Epochs: 20
+2025-08-23 02:33:35,834 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:36,552 - ERROR - Experiment phase1_0047 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:36,553 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:36,560 - INFO - 
+Progress: 49/168
+2025-08-23 02:33:36,560 - INFO - 
+======================================================================
+2025-08-23 02:33:36,560 - INFO - Starting Experiment: phase1_0048
+2025-08-23 02:33:36,560 - INFO - ======================================================================
+2025-08-23 02:33:36,560 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:36,560 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:36,561 - INFO - Epochs: 10
+2025-08-23 02:33:36,561 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:37,136 - ERROR - Experiment phase1_0048 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:37,138 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:37,145 - INFO - 
+Progress: 50/168
+2025-08-23 02:33:37,145 - INFO - 
+======================================================================
+2025-08-23 02:33:37,145 - INFO - Starting Experiment: phase1_0049
+2025-08-23 02:33:37,145 - INFO - ======================================================================
+2025-08-23 02:33:37,145 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:37,145 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:37,145 - INFO - Epochs: 15
+2025-08-23 02:33:37,145 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:37,722 - ERROR - Experiment phase1_0049 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:37,722 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:37,729 - INFO - 
+Progress: 51/168
+2025-08-23 02:33:37,729 - INFO - 
+======================================================================
+2025-08-23 02:33:37,729 - INFO - Starting Experiment: phase1_0050
+2025-08-23 02:33:37,729 - INFO - ======================================================================
+2025-08-23 02:33:37,729 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:37,729 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:37,730 - INFO - Epochs: 20
+2025-08-23 02:33:37,730 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:38,314 - ERROR - Experiment phase1_0050 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:38,314 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:38,321 - INFO - 
+Progress: 52/168
+2025-08-23 02:33:38,321 - INFO - 
+======================================================================
+2025-08-23 02:33:38,321 - INFO - Starting Experiment: phase1_0051
+2025-08-23 02:33:38,321 - INFO - ======================================================================
+2025-08-23 02:33:38,321 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:38,321 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:38,322 - INFO - Epochs: 10
+2025-08-23 02:33:38,322 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:39,058 - ERROR - Experiment phase1_0051 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:39,058 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:39,067 - INFO - 
+Progress: 53/168
+2025-08-23 02:33:39,067 - INFO - 
+======================================================================
+2025-08-23 02:33:39,067 - INFO - Starting Experiment: phase1_0052
+2025-08-23 02:33:39,067 - INFO - ======================================================================
+2025-08-23 02:33:39,067 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:39,067 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:39,067 - INFO - Epochs: 15
+2025-08-23 02:33:39,067 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:39,759 - ERROR - Experiment phase1_0052 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:39,759 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:39,770 - INFO - 
+Progress: 54/168
+2025-08-23 02:33:39,770 - INFO - 
+======================================================================
+2025-08-23 02:33:39,770 - INFO - Starting Experiment: phase1_0053
+2025-08-23 02:33:39,770 - INFO - ======================================================================
+2025-08-23 02:33:39,770 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:39,770 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:39,770 - INFO - Epochs: 20
+2025-08-23 02:33:39,770 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:40,407 - ERROR - Experiment phase1_0053 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:40,408 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:40,414 - INFO - 
+Progress: 55/168
+2025-08-23 02:33:40,415 - INFO - 
+======================================================================
+2025-08-23 02:33:40,415 - INFO - Starting Experiment: phase1_0054
+2025-08-23 02:33:40,415 - INFO - ======================================================================
+2025-08-23 02:33:40,415 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:40,415 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:40,415 - INFO - Epochs: 10
+2025-08-23 02:33:40,415 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:40,963 - ERROR - Experiment phase1_0054 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:40,964 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:40,971 - INFO - 
+Progress: 56/168
+2025-08-23 02:33:40,971 - INFO - 
+======================================================================
+2025-08-23 02:33:40,971 - INFO - Starting Experiment: phase1_0055
+2025-08-23 02:33:40,971 - INFO - ======================================================================
+2025-08-23 02:33:40,971 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:40,971 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:40,971 - INFO - Epochs: 15
+2025-08-23 02:33:40,971 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:41,538 - ERROR - Experiment phase1_0055 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:41,539 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:41,545 - INFO - 
+Progress: 57/168
+2025-08-23 02:33:41,545 - INFO - 
+======================================================================
+2025-08-23 02:33:41,545 - INFO - Starting Experiment: phase1_0056
+2025-08-23 02:33:41,545 - INFO - ======================================================================
+2025-08-23 02:33:41,545 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:41,546 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:41,546 - INFO - Epochs: 20
+2025-08-23 02:33:41,546 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:42,259 - ERROR - Experiment phase1_0056 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:42,260 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:42,269 - INFO - 
+Progress: 58/168
+2025-08-23 02:33:42,269 - INFO - 
+======================================================================
+2025-08-23 02:33:42,269 - INFO - Starting Experiment: phase1_0057
+2025-08-23 02:33:42,269 - INFO - ======================================================================
+2025-08-23 02:33:42,269 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:42,269 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:42,269 - INFO - Epochs: 10
+2025-08-23 02:33:42,269 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:42,947 - ERROR - Experiment phase1_0057 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:42,947 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:42,954 - INFO - 
+Progress: 59/168
+2025-08-23 02:33:42,954 - INFO - 
+======================================================================
+2025-08-23 02:33:42,954 - INFO - Starting Experiment: phase1_0058
+2025-08-23 02:33:42,955 - INFO - ======================================================================
+2025-08-23 02:33:42,955 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:42,955 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:42,955 - INFO - Epochs: 15
+2025-08-23 02:33:42,955 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:43,518 - ERROR - Experiment phase1_0058 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:43,519 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:43,526 - INFO - 
+Progress: 60/168
+2025-08-23 02:33:43,527 - INFO - 
+======================================================================
+2025-08-23 02:33:43,527 - INFO - Starting Experiment: phase1_0059
+2025-08-23 02:33:43,527 - INFO - ======================================================================
+2025-08-23 02:33:43,527 - INFO - Learning rate: 5e-05
+2025-08-23 02:33:43,527 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:43,527 - INFO - Epochs: 20
+2025-08-23 02:33:43,527 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:33:44,073 - ERROR - Experiment phase1_0059 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:44,073 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:44,080 - INFO - 
+Progress: 61/168
+2025-08-23 02:33:44,081 - INFO - 
+======================================================================
+2025-08-23 02:33:44,081 - INFO - Starting Experiment: phase2_0060
+2025-08-23 02:33:44,081 - INFO - ======================================================================
+2025-08-23 02:33:44,081 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:44,081 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:44,081 - INFO - Epochs: 15
+2025-08-23 02:33:44,081 - INFO - Weights: F=1.50, C=5.50, A=1.20
+2025-08-23 02:33:44,664 - ERROR - Experiment phase2_0060 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:44,664 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:44,671 - INFO - 
+Progress: 62/168
+2025-08-23 02:33:44,671 - INFO - 
+======================================================================
+2025-08-23 02:33:44,671 - INFO - Starting Experiment: phase2_0061
+2025-08-23 02:33:44,672 - INFO - ======================================================================
+2025-08-23 02:33:44,672 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:44,672 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:44,672 - INFO - Epochs: 20
+2025-08-23 02:33:44,672 - INFO - Weights: F=1.50, C=5.50, A=1.20
+2025-08-23 02:33:45,356 - ERROR - Experiment phase2_0061 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:45,356 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:45,363 - INFO - 
+Progress: 63/168
+2025-08-23 02:33:45,364 - INFO - 
+======================================================================
+2025-08-23 02:33:45,364 - INFO - Starting Experiment: phase2_0062
+2025-08-23 02:33:45,364 - INFO - ======================================================================
+2025-08-23 02:33:45,364 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:45,364 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:45,364 - INFO - Epochs: 15
+2025-08-23 02:33:45,364 - INFO - Weights: F=1.80, C=5.50, A=1.40
+2025-08-23 02:33:45,973 - ERROR - Experiment phase2_0062 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:45,973 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:45,981 - INFO - 
+Progress: 64/168
+2025-08-23 02:33:45,981 - INFO - 
+======================================================================
+2025-08-23 02:33:45,981 - INFO - Starting Experiment: phase2_0063
+2025-08-23 02:33:45,981 - INFO - ======================================================================
+2025-08-23 02:33:45,981 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:45,982 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:45,982 - INFO - Epochs: 20
+2025-08-23 02:33:45,982 - INFO - Weights: F=1.80, C=5.50, A=1.40
+2025-08-23 02:33:46,733 - WARNING - Parameter 'function'=<function ComprehensiveTuner.create_datasets.<locals>.tokenize_function at 0x7efc339d2340> of the transform datasets.arrow_dataset.Dataset._map_single couldn't be hashed properly, a random hash was used instead. Make sure your transforms and parameters are serializable with pickle or dill for the dataset fingerprinting and caching to work. If you reuse this transform, the caching mechanism will consider it to be different from the previous calls and recompute everything. This warning is only showed once. Subsequent hashing failures won't be showed.
+2025-08-23 02:33:46,906 - ERROR - Experiment phase2_0063 failed: --load_best_model_at_end requires the saving steps to be a round multiple of the evaluation steps, but found 50, which is not a round multiple of 20.
+2025-08-23 02:33:46,906 - INFO - Result saved to tuning_results/results_20250823_023305.jsonl
+2025-08-23 02:33:46,913 - INFO - 
+Progress: 65/168
+2025-08-23 02:33:46,914 - INFO - 
+======================================================================
+2025-08-23 02:33:46,914 - INFO - Starting Experiment: phase2_0064
+2025-08-23 02:33:46,914 - INFO - ======================================================================
+2025-08-23 02:33:46,914 - INFO - Learning rate: 2e-05
+2025-08-23 02:33:46,914 - INFO - Batch size: 8 x 2
+2025-08-23 02:33:46,914 - INFO - Epochs: 15
+2025-08-23 02:33:46,914 - INFO - Weights: F=2.10, C=5.50, A=1.60
+2025-08-23 02:35:26,771 - INFO - Loading and preparing data...
+2025-08-23 02:35:26,795 - INFO - Total samples: 1077
+2025-08-23 02:35:26,795 - INFO - foundation: 256 (23.8%)
+2025-08-23 02:35:26,795 - INFO - compliance: 97 (9.0%)
+2025-08-23 02:35:26,795 - INFO - applied: 338 (31.4%)
+2025-08-23 02:35:26,803 - INFO - Train: 753, Val: 162, Test: 162
+2025-08-23 02:35:26,803 - INFO - Balanced weight for foundation: 2.10
+2025-08-23 02:35:26,804 - INFO - Balanced weight for compliance: 5.55
+2025-08-23 02:35:26,804 - INFO - Balanced weight for applied: 1.59
+2025-08-23 02:35:26,843 - INFO - Using device: cuda
+2025-08-23 02:35:26,844 - INFO - Generating Phase 1 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 2 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 3 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 4 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 5 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 6 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 7 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 8 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 9 configurations...
+2025-08-23 02:35:26,844 - INFO - Generating Phase 10 configurations (combined best)...
+2025-08-23 02:35:26,844 - INFO - Generated 168 experiment configurations
+2025-08-23 02:35:26,844 - INFO - Starting tuning with 168 configurations
+2025-08-23 02:35:26,844 - INFO - 
+======================================================================
+2025-08-23 02:35:26,844 - INFO - Starting 168 experiments
+2025-08-23 02:35:26,844 - INFO - ======================================================================
+2025-08-23 02:35:26,845 - INFO - 
+Progress: 1/168
+2025-08-23 02:35:26,845 - INFO - 
+======================================================================
+2025-08-23 02:35:26,845 - INFO - Starting Experiment: phase1_0000
+2025-08-23 02:35:26,845 - INFO - ======================================================================
+2025-08-23 02:35:26,845 - INFO - Learning rate: 1e-05
+2025-08-23 02:35:26,845 - INFO - Batch size: 8 x 2
+2025-08-23 02:35:26,845 - INFO - Epochs: 10
+2025-08-23 02:35:26,845 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:35:27,840 - INFO - Starting training...
+2025-08-23 02:39:11,360 - INFO - Optimizing thresholds on validation set...
+2025-08-23 02:39:12,391 - INFO - Optimal thresholds found:
+2025-08-23 02:39:12,391 - INFO -   foundation: 0.55 (F1: 0.711)
+2025-08-23 02:39:12,391 - INFO -   compliance: 0.30 (F1: 0.839)
+2025-08-23 02:39:12,391 - INFO -   applied: 0.30 (F1: 0.652)
+2025-08-23 02:39:12,399 - INFO - Evaluating on test set...
+2025-08-23 02:39:13,278 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 02:39:13,278 - INFO - 
+Experiment phase1_0000 completed:
+2025-08-23 02:39:13,278 - INFO -   Test Foundation F1: 0.796
+2025-08-23 02:39:13,278 - INFO -   Test Applied F1: 0.682
+2025-08-23 02:39:13,278 - INFO -   Test Compliance F1: 0.903
+2025-08-23 02:39:13,278 - INFO -   Test Avg F1: 0.794
+2025-08-23 02:39:13,278 - INFO -   Time: 226.4s
+2025-08-23 02:39:13,332 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 02:39:13,333 - INFO - 
+Progress: 2/168
+2025-08-23 02:39:13,333 - INFO - 
+======================================================================
+2025-08-23 02:39:13,333 - INFO - Starting Experiment: phase1_0001
+2025-08-23 02:39:13,333 - INFO - ======================================================================
+2025-08-23 02:39:13,333 - INFO - Learning rate: 1e-05
+2025-08-23 02:39:13,333 - INFO - Batch size: 8 x 2
+2025-08-23 02:39:13,333 - INFO - Epochs: 15
+2025-08-23 02:39:13,333 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:39:14,175 - INFO - Starting training...
+2025-08-23 02:44:51,905 - INFO - Optimizing thresholds on validation set...
+2025-08-23 02:44:52,774 - INFO - Optimal thresholds found:
+2025-08-23 02:44:52,774 - INFO -   foundation: 0.50 (F1: 0.744)
+2025-08-23 02:44:52,774 - INFO -   compliance: 0.25 (F1: 0.828)
+2025-08-23 02:44:52,774 - INFO -   applied: 0.40 (F1: 0.683)
+2025-08-23 02:44:52,781 - INFO - Evaluating on test set...
+2025-08-23 02:44:53,644 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 02:44:53,644 - INFO - 
+Experiment phase1_0001 completed:
+2025-08-23 02:44:53,644 - INFO -   Test Foundation F1: 0.729
+2025-08-23 02:44:53,644 - INFO -   Test Applied F1: 0.701
+2025-08-23 02:44:53,644 - INFO -   Test Compliance F1: 0.867
+2025-08-23 02:44:53,644 - INFO -   Test Avg F1: 0.766
+2025-08-23 02:44:53,645 - INFO -   Time: 340.3s
+2025-08-23 02:44:53,665 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 02:44:53,665 - INFO - 
+Progress: 3/168
+2025-08-23 02:44:53,665 - INFO - 
+======================================================================
+2025-08-23 02:44:53,665 - INFO - Starting Experiment: phase1_0002
+2025-08-23 02:44:53,665 - INFO - ======================================================================
+2025-08-23 02:44:53,666 - INFO - Learning rate: 1e-05
+2025-08-23 02:44:53,666 - INFO - Batch size: 8 x 2
+2025-08-23 02:44:53,666 - INFO - Epochs: 20
+2025-08-23 02:44:53,666 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:44:54,861 - INFO - Starting training...
+2025-08-23 02:52:18,370 - INFO - Optimizing thresholds on validation set...
+2025-08-23 02:52:19,242 - INFO - Optimal thresholds found:
+2025-08-23 02:52:19,242 - INFO -   foundation: 0.25 (F1: 0.765)
+2025-08-23 02:52:19,242 - INFO -   compliance: 0.15 (F1: 0.828)
+2025-08-23 02:52:19,242 - INFO -   applied: 0.70 (F1: 0.708)
+2025-08-23 02:52:19,248 - INFO - Evaluating on test set...
+2025-08-23 02:52:20,095 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 02:52:20,096 - INFO - 
+Experiment phase1_0002 completed:
+2025-08-23 02:52:20,096 - INFO -   Test Foundation F1: 0.769
+2025-08-23 02:52:20,096 - INFO -   Test Applied F1: 0.703
+2025-08-23 02:52:20,096 - INFO -   Test Compliance F1: 0.867
+2025-08-23 02:52:20,096 - INFO -   Test Avg F1: 0.780
+2025-08-23 02:52:20,096 - INFO -   Time: 446.4s
+2025-08-23 02:52:20,133 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 02:52:20,133 - INFO - 
+Progress: 4/168
+2025-08-23 02:52:20,133 - INFO - 
+======================================================================
+2025-08-23 02:52:20,133 - INFO - Starting Experiment: phase1_0003
+2025-08-23 02:52:20,133 - INFO - ======================================================================
+2025-08-23 02:52:20,133 - INFO - Learning rate: 1e-05
+2025-08-23 02:52:20,133 - INFO - Batch size: 8 x 2
+2025-08-23 02:52:20,133 - INFO - Epochs: 10
+2025-08-23 02:52:20,134 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:52:21,349 - INFO - Starting training...
+2025-08-23 02:56:00,448 - INFO - Optimizing thresholds on validation set...
+2025-08-23 02:56:01,479 - INFO - Optimal thresholds found:
+2025-08-23 02:56:01,479 - INFO -   foundation: 0.55 (F1: 0.711)
+2025-08-23 02:56:01,479 - INFO -   compliance: 0.65 (F1: 0.828)
+2025-08-23 02:56:01,479 - INFO -   applied: 0.65 (F1: 0.688)
+2025-08-23 02:56:01,518 - INFO - Evaluating on test set...
+2025-08-23 02:56:02,365 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 02:56:02,365 - INFO - 
+Experiment phase1_0003 completed:
+2025-08-23 02:56:02,365 - INFO -   Test Foundation F1: 0.779
+2025-08-23 02:56:02,365 - INFO -   Test Applied F1: 0.722
+2025-08-23 02:56:02,365 - INFO -   Test Compliance F1: 0.867
+2025-08-23 02:56:02,365 - INFO -   Test Avg F1: 0.789
+2025-08-23 02:56:02,365 - INFO -   Time: 222.2s
+2025-08-23 02:56:02,387 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 02:56:02,387 - INFO - 
+Progress: 5/168
+2025-08-23 02:56:02,387 - INFO - 
+======================================================================
+2025-08-23 02:56:02,387 - INFO - Starting Experiment: phase1_0004
+2025-08-23 02:56:02,387 - INFO - ======================================================================
+2025-08-23 02:56:02,387 - INFO - Learning rate: 1e-05
+2025-08-23 02:56:02,387 - INFO - Batch size: 8 x 2
+2025-08-23 02:56:02,387 - INFO - Epochs: 15
+2025-08-23 02:56:02,387 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 02:56:03,515 - INFO - Starting training...
+2025-08-23 03:01:35,821 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:01:36,846 - INFO - Optimal thresholds found:
+2025-08-23 03:01:36,846 - INFO -   foundation: 0.55 (F1: 0.734)
+2025-08-23 03:01:36,846 - INFO -   compliance: 0.45 (F1: 0.828)
+2025-08-23 03:01:36,846 - INFO -   applied: 0.75 (F1: 0.701)
+2025-08-23 03:01:36,852 - INFO - Evaluating on test set...
+2025-08-23 03:01:37,695 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:01:37,695 - INFO - 
+Experiment phase1_0004 completed:
+2025-08-23 03:01:37,695 - INFO -   Test Foundation F1: 0.742
+2025-08-23 03:01:37,695 - INFO -   Test Applied F1: 0.645
+2025-08-23 03:01:37,695 - INFO -   Test Compliance F1: 0.867
+2025-08-23 03:01:37,695 - INFO -   Test Avg F1: 0.751
+2025-08-23 03:01:37,695 - INFO -   Time: 335.3s
+2025-08-23 03:01:37,750 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:01:37,750 - INFO - 
+Progress: 6/168
+2025-08-23 03:01:37,750 - INFO - 
+======================================================================
+2025-08-23 03:01:37,750 - INFO - Starting Experiment: phase1_0005
+2025-08-23 03:01:37,750 - INFO - ======================================================================
+2025-08-23 03:01:37,750 - INFO - Learning rate: 1e-05
+2025-08-23 03:01:37,751 - INFO - Batch size: 8 x 2
+2025-08-23 03:01:37,751 - INFO - Epochs: 20
+2025-08-23 03:01:37,751 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:01:38,987 - INFO - Starting training...
+2025-08-23 03:09:04,375 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:09:05,245 - INFO - Optimal thresholds found:
+2025-08-23 03:09:05,245 - INFO -   foundation: 0.90 (F1: 0.744)
+2025-08-23 03:09:05,245 - INFO -   compliance: 0.45 (F1: 0.875)
+2025-08-23 03:09:05,245 - INFO -   applied: 0.15 (F1: 0.661)
+2025-08-23 03:09:05,251 - INFO - Evaluating on test set...
+2025-08-23 03:09:06,094 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:09:06,094 - INFO - 
+Experiment phase1_0005 completed:
+2025-08-23 03:09:06,094 - INFO -   Test Foundation F1: 0.714
+2025-08-23 03:09:06,095 - INFO -   Test Applied F1: 0.619
+2025-08-23 03:09:06,095 - INFO -   Test Compliance F1: 0.903
+2025-08-23 03:09:06,095 - INFO -   Test Avg F1: 0.746
+2025-08-23 03:09:06,095 - INFO -   Time: 448.3s
+2025-08-23 03:09:06,115 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:09:06,116 - INFO - 
+Progress: 7/168
+2025-08-23 03:09:06,116 - INFO - 
+======================================================================
+2025-08-23 03:09:06,116 - INFO - Starting Experiment: phase1_0006
+2025-08-23 03:09:06,116 - INFO - ======================================================================
+2025-08-23 03:09:06,116 - INFO - Learning rate: 1e-05
+2025-08-23 03:09:06,116 - INFO - Batch size: 8 x 2
+2025-08-23 03:09:06,116 - INFO - Epochs: 10
+2025-08-23 03:09:06,116 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:09:07,495 - INFO - Starting training...
+2025-08-23 03:12:57,575 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:12:58,450 - INFO - Optimal thresholds found:
+2025-08-23 03:12:58,450 - INFO -   foundation: 0.70 (F1: 0.712)
+2025-08-23 03:12:58,450 - INFO -   compliance: 0.40 (F1: 0.839)
+2025-08-23 03:12:58,450 - INFO -   applied: 0.50 (F1: 0.649)
+2025-08-23 03:12:58,457 - INFO - Evaluating on test set...
+2025-08-23 03:12:59,304 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:12:59,304 - INFO - 
+Experiment phase1_0006 completed:
+2025-08-23 03:12:59,304 - INFO -   Test Foundation F1: 0.734
+2025-08-23 03:12:59,304 - INFO -   Test Applied F1: 0.729
+2025-08-23 03:12:59,304 - INFO -   Test Compliance F1: 0.903
+2025-08-23 03:12:59,304 - INFO -   Test Avg F1: 0.789
+2025-08-23 03:12:59,304 - INFO -   Time: 233.2s
+2025-08-23 03:12:59,323 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:12:59,323 - INFO - 
+Progress: 8/168
+2025-08-23 03:12:59,323 - INFO - 
+======================================================================
+2025-08-23 03:12:59,323 - INFO - Starting Experiment: phase1_0007
+2025-08-23 03:12:59,323 - INFO - ======================================================================
+2025-08-23 03:12:59,323 - INFO - Learning rate: 1e-05
+2025-08-23 03:12:59,324 - INFO - Batch size: 8 x 2
+2025-08-23 03:12:59,324 - INFO - Epochs: 15
+2025-08-23 03:12:59,324 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:13:00,578 - INFO - Starting training...
+2025-08-23 03:18:39,204 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:18:40,079 - INFO - Optimal thresholds found:
+2025-08-23 03:18:40,079 - INFO -   foundation: 0.85 (F1: 0.773)
+2025-08-23 03:18:40,079 - INFO -   compliance: 0.45 (F1: 0.867)
+2025-08-23 03:18:40,079 - INFO -   applied: 0.30 (F1: 0.684)
+2025-08-23 03:18:40,085 - INFO - Evaluating on test set...
+2025-08-23 03:18:40,933 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:18:40,933 - INFO - 
+Experiment phase1_0007 completed:
+2025-08-23 03:18:40,933 - INFO -   Test Foundation F1: 0.691
+2025-08-23 03:18:40,933 - INFO -   Test Applied F1: 0.667
+2025-08-23 03:18:40,933 - INFO -   Test Compliance F1: 0.903
+2025-08-23 03:18:40,933 - INFO -   Test Avg F1: 0.754
+2025-08-23 03:18:40,933 - INFO -   Time: 341.6s
+2025-08-23 03:18:40,968 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:18:40,968 - INFO - 
+Progress: 9/168
+2025-08-23 03:18:40,968 - INFO - 
+======================================================================
+2025-08-23 03:18:40,969 - INFO - Starting Experiment: phase1_0008
+2025-08-23 03:18:40,969 - INFO - ======================================================================
+2025-08-23 03:18:40,969 - INFO - Learning rate: 1e-05
+2025-08-23 03:18:40,969 - INFO - Batch size: 8 x 2
+2025-08-23 03:18:40,969 - INFO - Epochs: 20
+2025-08-23 03:18:40,969 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:18:42,257 - INFO - Starting training...
+2025-08-23 03:26:16,113 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:26:16,983 - INFO - Optimal thresholds found:
+2025-08-23 03:26:16,983 - INFO -   foundation: 0.60 (F1: 0.763)
+2025-08-23 03:26:16,983 - INFO -   compliance: 0.30 (F1: 0.867)
+2025-08-23 03:26:16,983 - INFO -   applied: 0.65 (F1: 0.679)
+2025-08-23 03:26:16,990 - INFO - Evaluating on test set...
+2025-08-23 03:26:17,836 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:26:17,836 - INFO - 
+Experiment phase1_0008 completed:
+2025-08-23 03:26:17,837 - INFO -   Test Foundation F1: 0.738
+2025-08-23 03:26:17,837 - INFO -   Test Applied F1: 0.718
+2025-08-23 03:26:17,837 - INFO -   Test Compliance F1: 0.875
+2025-08-23 03:26:17,837 - INFO -   Test Avg F1: 0.777
+2025-08-23 03:26:17,837 - INFO -   Time: 456.9s
+2025-08-23 03:26:17,894 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:26:17,895 - INFO - 
+Progress: 10/168
+2025-08-23 03:26:17,895 - INFO - 
+======================================================================
+2025-08-23 03:26:17,895 - INFO - Starting Experiment: phase1_0009
+2025-08-23 03:26:17,895 - INFO - ======================================================================
+2025-08-23 03:26:17,895 - INFO - Learning rate: 1e-05
+2025-08-23 03:26:17,895 - INFO - Batch size: 8 x 2
+2025-08-23 03:26:17,895 - INFO - Epochs: 10
+2025-08-23 03:26:17,895 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:26:19,118 - INFO - Starting training...
+2025-08-23 03:30:03,882 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:30:04,833 - INFO - Optimal thresholds found:
+2025-08-23 03:30:04,833 - INFO -   foundation: 0.85 (F1: 0.722)
+2025-08-23 03:30:04,833 - INFO -   compliance: 0.40 (F1: 0.839)
+2025-08-23 03:30:04,833 - INFO -   applied: 0.40 (F1: 0.651)
+2025-08-23 03:30:04,840 - INFO - Evaluating on test set...
+2025-08-23 03:30:05,691 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:30:05,691 - INFO - 
+Experiment phase1_0009 completed:
+2025-08-23 03:30:05,691 - INFO -   Test Foundation F1: 0.725
+2025-08-23 03:30:05,691 - INFO -   Test Applied F1: 0.695
+2025-08-23 03:30:05,691 - INFO -   Test Compliance F1: 0.903
+2025-08-23 03:30:05,692 - INFO -   Test Avg F1: 0.774
+2025-08-23 03:30:05,692 - INFO -   Time: 227.8s
+2025-08-23 03:30:05,740 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:30:05,741 - INFO - 
+Progress: 11/168
+2025-08-23 03:30:05,741 - INFO - 
+======================================================================
+2025-08-23 03:30:05,741 - INFO - Starting Experiment: phase1_0010
+2025-08-23 03:30:05,741 - INFO - ======================================================================
+2025-08-23 03:30:05,741 - INFO - Learning rate: 1e-05
+2025-08-23 03:30:05,741 - INFO - Batch size: 8 x 2
+2025-08-23 03:30:05,741 - INFO - Epochs: 15
+2025-08-23 03:30:05,741 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:30:07,488 - INFO - Starting training...
+2025-08-23 03:35:47,315 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:35:48,341 - INFO - Optimal thresholds found:
+2025-08-23 03:35:48,341 - INFO -   foundation: 0.50 (F1: 0.769)
+2025-08-23 03:35:48,341 - INFO -   compliance: 0.20 (F1: 0.867)
+2025-08-23 03:35:48,341 - INFO -   applied: 0.60 (F1: 0.679)
+2025-08-23 03:35:48,348 - INFO - Evaluating on test set...
+2025-08-23 03:35:49,199 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:35:49,199 - INFO - 
+Experiment phase1_0010 completed:
+2025-08-23 03:35:49,199 - INFO -   Test Foundation F1: 0.736
+2025-08-23 03:35:49,199 - INFO -   Test Applied F1: 0.717
+2025-08-23 03:35:49,199 - INFO -   Test Compliance F1: 0.875
+2025-08-23 03:35:49,199 - INFO -   Test Avg F1: 0.776
+2025-08-23 03:35:49,199 - INFO -   Time: 343.5s
+2025-08-23 03:35:49,218 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:35:49,218 - INFO - 
+Progress: 12/168
+2025-08-23 03:35:49,218 - INFO - 
+======================================================================
+2025-08-23 03:35:49,218 - INFO - Starting Experiment: phase1_0011
+2025-08-23 03:35:49,218 - INFO - ======================================================================
+2025-08-23 03:35:49,218 - INFO - Learning rate: 1e-05
+2025-08-23 03:35:49,218 - INFO - Batch size: 8 x 2
+2025-08-23 03:35:49,218 - INFO - Epochs: 20
+2025-08-23 03:35:49,218 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:35:50,514 - INFO - Starting training...
+2025-08-23 03:43:18,241 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:43:19,114 - INFO - Optimal thresholds found:
+2025-08-23 03:43:19,114 - INFO -   foundation: 0.55 (F1: 0.761)
+2025-08-23 03:43:19,114 - INFO -   compliance: 0.15 (F1: 0.848)
+2025-08-23 03:43:19,114 - INFO -   applied: 0.10 (F1: 0.667)
+2025-08-23 03:43:19,120 - INFO - Evaluating on test set...
+2025-08-23 03:43:19,967 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:43:19,967 - INFO - 
+Experiment phase1_0011 completed:
+2025-08-23 03:43:19,967 - INFO -   Test Foundation F1: 0.725
+2025-08-23 03:43:19,967 - INFO -   Test Applied F1: 0.644
+2025-08-23 03:43:19,967 - INFO -   Test Compliance F1: 0.903
+2025-08-23 03:43:19,967 - INFO -   Test Avg F1: 0.758
+2025-08-23 03:43:19,967 - INFO -   Time: 450.7s
+2025-08-23 03:43:20,017 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:43:20,018 - INFO - 
+Progress: 13/168
+2025-08-23 03:43:20,018 - INFO - 
+======================================================================
+2025-08-23 03:43:20,018 - INFO - Starting Experiment: phase1_0012
+2025-08-23 03:43:20,018 - INFO - ======================================================================
+2025-08-23 03:43:20,018 - INFO - Learning rate: 1.5e-05
+2025-08-23 03:43:20,018 - INFO - Batch size: 8 x 2
+2025-08-23 03:43:20,018 - INFO - Epochs: 10
+2025-08-23 03:43:20,018 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:43:21,308 - INFO - Starting training...
+2025-08-23 03:47:09,529 - INFO - Optimizing thresholds on validation set...
+2025-08-23 03:47:10,518 - INFO - Optimal thresholds found:
+2025-08-23 03:47:10,518 - INFO -   foundation: 0.60 (F1: 0.763)
+2025-08-23 03:47:10,518 - INFO -   compliance: 0.70 (F1: 0.867)
+2025-08-23 03:47:10,518 - INFO -   applied: 0.70 (F1: 0.641)
+2025-08-23 03:47:10,525 - INFO - Evaluating on test set...
+2025-08-23 03:47:11,402 - INFO - Result saved to tuning_results/results_20250823_023526.jsonl
+2025-08-23 03:47:11,403 - INFO - 
+Experiment phase1_0012 completed:
+2025-08-23 03:47:11,403 - INFO -   Test Foundation F1: 0.744
+2025-08-23 03:47:11,403 - INFO -   Test Applied F1: 0.727
+2025-08-23 03:47:11,403 - INFO -   Test Compliance F1: 0.933
+2025-08-23 03:47:11,403 - INFO -   Test Avg F1: 0.802
+2025-08-23 03:47:11,403 - INFO -   Time: 231.4s
+2025-08-23 03:47:11,420 - INFO - Summary saved to tuning_results/summary.txt
+2025-08-23 03:47:11,420 - INFO - 
+Progress: 14/168
+2025-08-23 03:47:11,420 - INFO - 
+======================================================================
+2025-08-23 03:47:11,420 - INFO - Starting Experiment: phase1_0013
+2025-08-23 03:47:11,420 - INFO - ======================================================================
+2025-08-23 03:47:11,420 - INFO - Learning rate: 1.5e-05
+2025-08-23 03:47:11,420 - INFO - Batch size: 8 x 2
+2025-08-23 03:47:11,420 - INFO - Epochs: 15
+2025-08-23 03:47:11,421 - INFO - Weights: F=2.10, C=5.55, A=1.59
+2025-08-23 03:47:12,489 - INFO - Starting training...
