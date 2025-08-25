@@ -1,0 +1,106 @@
+{
+  "results": {
+    "foundation": {
+      "validation": {
+        "eval_loss": 1.2109791040420532,
+        "eval_precision": 0.7435897435897436,
+        "eval_recall": 0.6744186046511628,
+        "eval_f1": 0.7073170731707317,
+        "eval_accuracy": 0.8333333333333334,
+        "eval_runtime": 0.852,
+        "eval_samples_per_second": 169.013,
+        "eval_steps_per_second": 10.563,
+        "epoch": 8.0
+      },
+      "test": {
+        "precision": 0.6739130434782609,
+        "recall": 0.6739130434782609,
+        "f1": 0.6739130434782609,
+        "accuracy": 0.7916666666666666,
+        "confusion_matrix": [
+          [
+            83,
+            15
+          ],
+          [
+            15,
+            31
+          ]
+        ]
+      }
+    },
+    "compliance": {
+      "validation": {
+        "eval_loss": 0.00865998212248087,
+        "eval_precision": 0.9230769230769231,
+        "eval_recall": 1.0,
+        "eval_f1": 0.96,
+        "eval_accuracy": 0.9930555555555556,
+        "eval_runtime": 0.9275,
+        "eval_samples_per_second": 155.25,
+        "eval_steps_per_second": 9.703,
+        "epoch": 8.0
+      },
+      "test": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "accuracy": 0.9930555555555556,
+        "confusion_matrix": [
+          [
+            129,
+            0
+          ],
+          [
+            1,
+            14
+          ]
+        ]
+      }
+    },
+    "applied": {
+      "validation": {
+        "eval_loss": 0.8208127617835999,
+        "eval_precision": 0.8421052631578947,
+        "eval_recall": 0.8695652173913043,
+        "eval_f1": 0.8556149732620321,
+        "eval_accuracy": 0.8125,
+        "eval_runtime": 0.8925,
+        "eval_samples_per_second": 161.347,
+        "eval_steps_per_second": 10.084,
+        "epoch": 8.0
+      },
+      "test": {
+        "precision": 0.8089887640449438,
+        "recall": 0.8372093023255814,
+        "f1": 0.8228571428571428,
+        "accuracy": 0.7847222222222222,
+        "confusion_matrix": [
+          [
+            41,
+            17
+          ],
+          [
+            14,
+            72
+          ]
+        ]
+      }
+    }
+  },
+  "summary": {
+    "average_precision": 0.8276339358410683,
+    "average_recall": 0.8148185597123919,
+    "average_f1": 0.8207624759049047,
+    "hamming_loss": 0.14351851851851852,
+    "subset_accuracy": 0.7291666666666666
+  },
+  "config": {
+    "model": "roberta-base",
+    "batch_size": 8,
+    "epochs": 8,
+    "max_length": 512,
+    "learning_rate": 2e-05,
+    "random_seed": 42
+  }
+}

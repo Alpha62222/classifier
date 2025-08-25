@@ -1,0 +1,67 @@
+🖥️  Using device: cuda
+   GPU: NVIDIA GeForce RTX 4060
+
+📊 Loading data...
+Total samples: 960
+
+📈 Label Distribution:
+  foundation  :  341 jobs (35.5%)
+  compliance  :   99 jobs (10.3%)
+  applied     :  540 jobs (56.2%)
+
+📦 Data Split:
+  Training:   672 samples
+  Validation: 144 samples
+  Test:       144 samples
+
+🤖 Loading tokenizer: roberta-base
+
+============================================================
+ STARTING SINGLE-LABEL CLASSIFICATION TRAINING
+============================================================
+
+============================================================
+ Training Binary Classifier for: FOUNDATION
+============================================================
+Positive samples: 252 (37.5%)
+Negative samples: 420 (62.5%)
+Class weight for positive: 1.67
+Map:   0%|          | 0/672 [00:00<?, ? examples/s]Map: 100%|██████████| 672/672 [00:00<00:00, 2726.87 examples/s]Map: 100%|██████████| 672/672 [00:00<00:00, 2687.33 examples/s]
+Map:   0%|          | 0/144 [00:00<?, ? examples/s]Map: 100%|██████████| 144/144 [00:00<00:00, 3574.29 examples/s]
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at roberta-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+
+🚀 Starting training for foundation...
+  0%|          | 0/336 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/erand/juna/single_label_classification.py", line 339, in <module>
+    trainer, val_results = train_binary_classifier(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/juna/single_label_classification.py", line 267, in train_binary_classifier
+    train_result = trainer.train()
+                   ^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/transformers/trainer.py", line 2238, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/transformers/trainer.py", line 2582, in _inner_training_loop
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/transformers/trainer.py", line 3796, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/juna/single_label_classification.py", line 250, in compute_loss
+    loss = loss_fct(logits.view(-1, 2), labels.view(-1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/torch/nn/modules/loss.py", line 1310, in forward
+    return F.cross_entropy(
+           ^^^^^^^^^^^^^^^^
+  File "/home/erand/anaconda3/envs/classifier/lib/python3.11/site-packages/torch/nn/functional.py", line 3462, in cross_entropy
+    return torch._C._nn.cross_entropy_loss(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: expected scalar type Float but found Double
+  0%|          | 0/336 [00:03<?, ?it/s]
