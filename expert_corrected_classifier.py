@@ -162,7 +162,7 @@ def train_expert_corrected_classifier():
     
     # Load data
     print("\n📂 Loading data...")
-    df = pd.read_csv('job_classification_labels_5_cleaned.csv', dtype={'job_description': str})
+    df = pd.read_csv('job_classification_labels_6_cleaned.csv', dtype={'job_description': str})
     label_columns = ['foundation', 'compliance', 'applied']
     
     print(f"Total samples: {len(df)}")
